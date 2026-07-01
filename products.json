@@ -1,0 +1,368 @@
+[
+  {
+    "id": "1",
+    "slug": "sony-wh1000xm5",
+    "name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "category": "tech",
+    "price": "£349.00",
+    "onSale": false,
+    "salePrice": "",
+    "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=800&q=80",
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80"
+    ],
+    "shortReview": "The best noise-cancelling headphones I've ever tested. Sony have outdone themselves with the XM5.",
+    "fullReview": "I've tested a lot of headphones over the years, but the Sony WH-1000XM5 sits in a category of its own. From the moment you put them on, the noise cancellation is jaw-dropping.\n\nThe build quality has been refined significantly. After 8 hours of continuous wear, I experienced zero discomfort. Audio quality is exceptional — rich bass, detailed mids, crisp highs.\n\nBattery life hits an honest 30 hours with ANC enabled, and 3 minutes of charging gives you 3 hours of playback.",
+    "verdict": "The definitive noise-cancelling headphone. No compromises.",
+    "whyIRecommend": "I use these every single day. Whether on a packed train or working from a noisy café — the XM5 delivers every time.",
+    "pros": ["Industry-leading noise cancellation", "30-hour battery life", "Exceptional audio quality", "3-min quick charge"],
+    "cons": ["Premium price point", "Cannot fold flat like XM4", "Touch controls take time to learn"],
+    "scores": { "overall": 9.8, "performance": 10, "value": 8, "quality": 10, "easeOfUse": 9 },
+    "platforms": ["tiktok", "instagram", "youtube"],
+    "platformLinks": {
+      "tiktok": "https://tiktok.com",
+      "instagram": "https://instagram.com",
+      "youtube": "https://youtube.com"
+    },
+    "amazonLink": "https://amazon.co.uk",
+    "trending": true,
+    "featured": true,
+    "tags": ["headphones", "audio", "wireless"]
+  },
+  {
+    "id": "2",
+    "slug": "airpods-pro-2",
+    "name": "AirPods Pro (2nd Gen)",
+    "brand": "Apple",
+    "category": "tech",
+    "price": "£229.00",
+    "onSale": true,
+    "salePrice": "£179.00",
+    "image": "https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?w=800&q=80",
+      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800&q=80"
+    ],
+    "shortReview": "Apple's best earbuds yet. The transparency mode feels like genuine hearing superpowers.",
+    "fullReview": "The AirPods Pro 2nd generation represent a genuine leap forward. The Adaptive Transparency mode is uncanny — you can hear the world naturally while still getting audio isolation when you need it.\n\nFor city walkers and commuters, this is genuinely transformative. The H2 chip makes everything feel effortlessly intelligent.\n\nBattery life is solid at 6 hours from the buds alone, with 24 hours total from the case.",
+    "verdict": "The earbuds I recommend to everyone, every time.",
+    "whyIRecommend": "I switched from over-ears for my daily commute specifically because of the transparency mode. It's that good.",
+    "pros": ["Best-in-class transparency mode", "Excellent ANC for in-ears", "Seamless Apple ecosystem", "Personalised Spatial Audio"],
+    "cons": ["Expensive for in-ears", "Best with iPhone only", "6-hour battery from buds alone"],
+    "scores": { "overall": 9.4, "performance": 10, "value": 8, "quality": 9, "easeOfUse": 10 },
+    "platforms": ["tiktok", "instagram"],
+    "platformLinks": {
+      "tiktok": "https://tiktok.com",
+      "instagram": "https://instagram.com"
+    },
+    "amazonLink": "https://amazon.co.uk",
+    "trending": true,
+    "featured": true,
+    "tags": ["earbuds", "apple", "wireless"]
+  },
+  {
+    "id": "3",
+    "slug": "ninja-speedi",
+    "name": "Ninja Speedi Rapid Cooker",
+    "brand": "Ninja",
+    "category": "kitchen",
+    "price": "£179.99",
+    "onSale": true,
+    "salePrice": "£139.99",
+    "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80"
+    ],
+    "shortReview": "Air fryer meets pressure cooker in one beautiful device. It's changed how I cook completely.",
+    "fullReview": "The Ninja Speedi is the kitchen gadget I wish I'd bought years ago. The Speedi Meals function lets you cook protein and sides simultaneously.\n\nIn 15 minutes you have a complete meal. Cleanup is where Ninja really wins — everything fits in the dishwasher.\n\nI've used this almost every day for six months and it still looks and performs like new.",
+    "verdict": "The kitchen appliance that actually earns its worktop space.",
+    "whyIRecommend": "I meal prep every Sunday and the Speedi has cut my cooking time in half.",
+    "pros": ["11 cooking functions in one", "Two-zone Speedi Meals", "Fast cooking times", "Dishwasher-safe cleanup"],
+    "cons": ["Large worktop footprint", "Learning curve for pressure cooking", "Lid fiddly when hot"],
+    "scores": { "overall": 9.0, "performance": 9, "value": 9, "quality": 9, "easeOfUse": 8 },
+    "platforms": ["tiktok", "instagram", "pinterest"],
+    "platformLinks": {
+      "tiktok": "https://tiktok.com",
+      "pinterest": "https://pinterest.com"
+    },
+    "amazonLink": "https://amazon.co.uk",
+    "trending": false,
+    "featured": false,
+    "tags": ["air fryer", "ninja", "kitchen"]
+  },
+  {
+    "id": "4",
+    "slug": "nespresso-vertuo",
+    "name": "Nespresso Vertuo Next",
+    "brand": "Nespresso",
+    "category": "kitchen",
+    "price": "£129.99",
+    "onSale": false,
+    "salePrice": "",
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80"
+    ],
+    "shortReview": "Barista-quality coffee at home in 25 seconds. I haven't visited a coffee shop since buying this.",
+    "fullReview": "The Nespresso Vertuo Next reads the barcode on every pod and automatically selects perfect brewing parameters. You press one button. That's it.\n\nThe coffee quality is exceptional. The centrifusion technology creates a thick, genuine crema that rivals what you'd get at a good café.\n\nIt heats up in 30 seconds and the five cup sizes cover everything from espresso to a large filter-style coffee.",
+    "verdict": "The best coffee machine under £150. Period.",
+    "whyIRecommend": "My morning routine is built around this machine. It's the first thing I use every day.",
+    "pros": ["One-touch barista quality", "Stunning crema every cup", "Heats up in 30 seconds", "Five cup sizes"],
+    "cons": ["Ongoing pod cost", "Less eco-friendly than ground coffee", "Pod selection limits"],
+    "scores": { "overall": 9.1, "performance": 9, "value": 9, "quality": 8, "easeOfUse": 10 },
+    "platforms": ["instagram", "tiktok"],
+    "platformLinks": {
+      "instagram": "https://instagram.com",
+      "tiktok": "https://tiktok.com"
+    },
+    "amazonLink": "https://amazon.co.uk",
+    "trending": false,
+    "featured": true,
+    "tags": ["coffee", "nespresso", "kitchen"]
+  },
+  {
+    "id": "5",
+    "slug": "garmin-forerunner-265",
+    "name": "Garmin Forerunner 265",
+    "brand": "Garmin",
+    "category": "fitness",
+    "price": "£449.99",
+    "onSale": false,
+    "salePrice": "",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80"
+    ],
+    "shortReview": "The running watch that made me take training seriously. GPS accuracy is unmatched.",
+    "fullReview": "The Garmin Forerunner 265 is the watch I'd recommend to any runner who wants to train smarter. The AMOLED display is gorgeous.\n\nTraining intelligence is where Garmin outshines the competition. Daily Suggested Workouts adapt to your fitness level and recovery status.\n\nGPS lock is near-instant and remarkably accurate. Battery life easily covers multi-day adventures — 13 days in smartwatch mode.",
+    "verdict": "The smartest running watch under £500.",
+    "whyIRecommend": "This watch changed how I train. The daily readiness scores mean I push hard when I can and rest when I need to.",
+    "pros": ["Accurate multi-band GPS", "Beautiful AMOLED display", "Daily Suggested Workouts AI", "13-day battery life"],
+    "cons": ["Premium price", "Steep learning curve", "App less polished than Apple"],
+    "scores": { "overall": 9.2, "performance": 10, "value": 8, "quality": 10, "easeOfUse": 8 },
+    "platforms": ["youtube", "instagram"],
+    "platformLinks": {
+      "youtube": "https://youtube.com",
+      "instagram": "https://instagram.com"
+    },
+    "amazonLink": "https://amazon.co.uk",
+    "trending": true,
+    "featured": false,
+    "tags": ["running", "garmin", "GPS", "fitness"]
+  },
+  {
+    "id": "6",
+    "slug": "theragun-pro-plus",
+    "name": "Theragun Pro Plus",
+    "brand": "Therabody",
+    "category": "fitness",
+    "price": "£549.00",
+    "onSale": true,
+    "salePrice": "£399.00",
+    "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80"
+    ],
+    "shortReview": "The percussive therapy device every athlete needs. Recovery has never felt this good.",
+    "fullReview": "I was sceptical about percussive therapy until I tried the Theragun. After three months, my post-training recovery has improved dramatically.\n\nThe Pro Plus adds heat and vibration to the standard percussive action. The heat attachment is particularly good for warming up cold muscles before training.\n\nNoise levels are noticeably lower than older models — you can hold a conversation while using it.",
+    "verdict": "The recovery tool that pays for itself in gym performance.",
+    "whyIRecommend": "I use this every single day — before and after training. My legs recover faster and my overall training quality has improved.",
+    "pros": ["Multi-therapy: percussion, heat, vibration", "Premium build quality", "150-min battery life", "Guided app routines"],
+    "cons": ["Very expensive", "Heavy for extended overhead use", "App requires account"],
+    "scores": { "overall": 9.0, "performance": 10, "value": 7, "quality": 10, "easeOfUse": 9 },
+    "platforms": ["youtube", "instagram", "tiktok"],
+    "platformLinks": {
+      "youtube": "https://youtube.com",
+      "instagram": "https://instagram.com",
+      "tiktok": "https://tiktok.com"
+    },
+    "amazonLink": "https://amazon.co.uk",
+    "trending": false,
+    "featured": true,
+    "tags": ["recovery", "massage gun", "fitness"]
+  },
+  {
+    "id": "7",
+    "slug": "dyson-airwrap",
+    "name": "Dyson Airwrap Multi-Styler",
+    "brand": "Dyson",
+    "category": "beauty",
+    "price": "£479.99",
+    "onSale": false,
+    "salePrice": "",
+    "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80"
+    ],
+    "shortReview": "Dyson has genuinely reinvented hair styling. The Coanda effect is real and remarkable.",
+    "fullReview": "The Dyson Airwrap is the most impressive hair styling tool I've reviewed. The Coanda effect relies on airflow rather than scorching heat, so the damage profile is dramatically lower.\n\nThe results speak for themselves — hair looks salon-finished and healthy. The attachments are excellent.\n\nIt's expensive, but if you use it daily it pays for itself compared to salon visits.",
+    "verdict": "Transformative hair technology. Worth every pound if you care about your hair.",
+    "whyIRecommend": "My hair looks better than it ever has. The lower heat combined with professional results is unmatched.",
+    "pros": ["Low-heat styling reduces damage", "Multiple attachments for all hair types", "Salon-quality results at home", "Intelligent heat control"],
+    "cons": ["Very expensive", "Learning curve for technique", "Heavy for extended use"],
+    "scores": { "overall": 9.3, "performance": 10, "value": 7, "quality": 10, "easeOfUse": 8 },
+    "platforms": ["tiktok", "instagram", "youtube", "pinterest"],
+    "platformLinks": {
+      "tiktok": "https://tiktok.com",
+      "instagram": "https://instagram.com",
+      "youtube": "https://youtube.com",
+      "pinterest": "https://pinterest.com"
+    },
+    "amazonLink": "https://amazon.co.uk",
+    "trending": true,
+    "featured": true,
+    "tags": ["hair", "dyson", "styling", "beauty"]
+  },
+  {
+    "id": "8",
+    "slug": "philips-hue",
+    "name": "Philips Hue Starter Kit",
+    "brand": "Philips",
+    "category": "home",
+    "price": "£99.99",
+    "onSale": false,
+    "salePrice": "",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80"
+    ],
+    "shortReview": "Smart lighting that actually improves your daily life. The ambiance it creates is genuinely incredible.",
+    "fullReview": "Philips Hue transformed my home environment. The app is one of the best smart home apps I've used — intuitive, reliable, and packed with useful features.\n\nRoutines let you wake up with sunrise simulation, wind down in the evening with warm amber tones.\n\nIntegration with Alexa, Google Home, and Apple HomeKit means you control everything with your voice.",
+    "verdict": "The smart home investment that actually changes how you live.",
+    "whyIRecommend": "My home feels completely different now. The right lighting for every moment changes your mood.",
+    "pros": ["Best smart lighting ecosystem", "Gorgeous colour and warmth range", "Works with all major smart home platforms", "Beautiful sunrise/sunset routines"],
+    "cons": ["Hue Bridge required (included in kit)", "Expands fast and gets expensive", "Bulbs pricier than standard smart bulbs"],
+    "scores": { "overall": 8.9, "performance": 9, "value": 8, "quality": 9, "easeOfUse": 9 },
+    "platforms": ["instagram", "youtube", "tiktok"],
+    "platformLinks": {
+      "instagram": "https://instagram.com",
+      "youtube": "https://youtube.com",
+      "tiktok": "https://tiktok.com"
+    },
+    "amazonLink": "https://amazon.co.uk",
+    "trending": false,
+    "featured": false,
+    "tags": ["smart home", "lighting", "philips"]
+  },
+  {
+    "id": "9",
+    "slug": "razer-deathadder-v3",
+    "name": "Razer DeathAdder V3",
+    "brand": "Razer",
+    "category": "gaming",
+    "price": "£89.99",
+    "onSale": true,
+    "salePrice": "£69.99",
+    "image": "https://images.unsplash.com/photo-1563297007-0686b7003af7?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1563297007-0686b7003af7?w=800&q=80"
+    ],
+    "shortReview": "The gaming mouse that pros trust for a reason. Lightweight, fast, and brutally accurate.",
+    "fullReview": "The Razer DeathAdder V3 is the culmination of years of pro player feedback. At 63g it's the lightest DeathAdder ever.\n\nThe Focus Pro 30K optical sensor tracks accurately on virtually every surface. The optical switches have an actuation point of just 0.2mm — clicks register faster than any mechanical switch.\n\n90-hour wireless battery life is genuinely excellent for a gaming mouse.",
+    "verdict": "The gaming mouse I reach for when performance matters most.",
+    "whyIRecommend": "I switched from a heavier mouse and my aim improved noticeably within a week.",
+    "pros": ["Exceptionally light at 63g", "Focus Pro 30K sensor", "Optical switches for faster clicks", "90-hour wireless battery"],
+    "cons": ["Right-handed only", "No RGB in this version", "Slippery without grips"],
+    "scores": { "overall": 9.5, "performance": 10, "value": 9, "quality": 9, "easeOfUse": 10 },
+    "platforms": ["youtube", "tiktok"],
+    "platformLinks": {
+      "youtube": "https://youtube.com",
+      "tiktok": "https://tiktok.com"
+    },
+    "amazonLink": "https://amazon.co.uk",
+    "trending": true,
+    "featured": true,
+    "tags": ["gaming", "mouse", "razer", "fps"]
+  },
+  {
+    "id": "10",
+    "slug": "samsung-odyssey-g7",
+    "name": "Samsung Odyssey G7 32\"",
+    "brand": "Samsung",
+    "category": "gaming",
+    "price": "£499.99",
+    "onSale": false,
+    "salePrice": "",
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=800&q=80"
+    ],
+    "shortReview": "1440p, 240Hz, 1ms. The gaming monitor that makes everything else feel slow.",
+    "fullReview": "The Samsung Odyssey G7 delivers 1440p at 240Hz with a 1ms response time — a combination that's genuinely transformative for competitive games.\n\nThe 1000R curve wraps your field of vision in a way flat monitors can't match. HDR 600 support produces impressive highlight detail.\n\nThe build quality is excellent — the stand offers full height, tilt, and pivot adjustment.",
+    "verdict": "The monitor that made competitive gaming feel like cheating.",
+    "whyIRecommend": "I upgraded from a 144Hz flat panel and the difference was immediate. Best display investment I've made.",
+    "pros": ["240Hz for smooth gameplay", "1440p resolution", "1000R immersive curve", "HDR 600 support"],
+    "cons": ["Premium price", "Requires powerful GPU", "Some bloom with HDR on"],
+    "scores": { "overall": 9.3, "performance": 10, "value": 8, "quality": 9, "easeOfUse": 9 },
+    "platforms": ["youtube", "instagram"],
+    "platformLinks": {
+      "youtube": "https://youtube.com"
+    },
+    "amazonLink": "https://amazon.co.uk",
+    "trending": false,
+    "featured": false,
+    "tags": ["gaming monitor", "samsung", "display"]
+  },
+  {
+    "id": "11",
+    "slug": "furbo-360",
+    "name": "Furbo 360° Dog Camera",
+    "brand": "Furbo",
+    "category": "pets",
+    "price": "£189.99",
+    "onSale": false,
+    "salePrice": "",
+    "image": "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=800&q=80"
+    ],
+    "shortReview": "Check in on your dog, talk to them, and toss treats — all from your phone. It's brilliant.",
+    "fullReview": "The Furbo 360° Dog Camera has completely changed how I manage leaving my dog home alone. The 360° rotating camera gives a complete view of any room.\n\nThe two-way audio is lag-free enough for your dog to recognise your voice immediately. The treat toss feature is the star attraction.\n\nAI alerts for barking, whining, and motion are genuinely useful.",
+    "verdict": "Peace of mind for every pet owner. I wouldn't leave home without it.",
+    "whyIRecommend": "My dog used to be anxious when I left. Now I check in every few hours, toss a treat, say hello — and her behaviour has genuinely improved.",
+    "pros": ["360° rotating camera", "Crystal-clear two-way audio", "Treat toss feature", "Smart AI activity alerts"],
+    "cons": ["Monthly subscription for full AI features", "Treat chamber needs regular refilling", "Can encourage attention-seeking"],
+    "scores": { "overall": 8.8, "performance": 9, "value": 8, "quality": 8, "easeOfUse": 10 },
+    "platforms": ["tiktok", "instagram"],
+    "platformLinks": {
+      "tiktok": "https://tiktok.com",
+      "instagram": "https://instagram.com"
+    },
+    "amazonLink": "https://amazon.co.uk",
+    "trending": false,
+    "featured": false,
+    "tags": ["pets", "dog camera", "furbo"]
+  },
+  {
+    "id": "12",
+    "slug": "kindle-paperwhite",
+    "name": "Kindle Paperwhite (11th Gen)",
+    "brand": "Amazon",
+    "category": "more",
+    "price": "£139.99",
+    "onSale": true,
+    "salePrice": "£109.99",
+    "image": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=800&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=800&q=80"
+    ],
+    "shortReview": "The best e-reader ever made. Reading on paper has nothing on this display.",
+    "fullReview": "The Kindle Paperwhite 5th generation is the definitive e-reader. The 6.8-inch 300ppi display is stunning — text is crisp, glare is virtually non-existent even in bright sunlight.\n\nWaterproof design (IPX8) means I read in the bath, by the pool, and at the beach without concern.\n\n10 weeks on a single charge is accurate in my experience. Genuinely one of the best-value products I've ever recommended.",
+    "verdict": "The best way to read. Simple as that.",
+    "whyIRecommend": "I read a book a week. The Paperwhite has made that possible by making reading more convenient than physical books.",
+    "pros": ["300ppi Paperwhite display", "Adjustable warm light", "Waterproof IPX8", "10-week battery life"],
+    "cons": ["Amazon ecosystem lock-in", "No physical page-turn buttons", "No wireless charging"],
+    "scores": { "overall": 9.6, "performance": 9, "value": 10, "quality": 9, "easeOfUse": 10 },
+    "platforms": ["instagram", "youtube", "pinterest"],
+    "platformLinks": {
+      "instagram": "https://instagram.com",
+      "youtube": "https://youtube.com"
+    },
+    "amazonLink": "https://amazon.co.uk",
+    "trending": true,
+    "featured": true,
+    "tags": ["kindle", "e-reader", "books"]
+  }
+]

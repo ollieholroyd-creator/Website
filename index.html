@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VALEN — Find Every Product I've Recommended</title>
+  <meta name="description" content="Discover every product I've recommended across TikTok, Instagram, YouTube, Pinterest and Facebook. Honest reviews, real scores.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ── Navbar ──────────────────────────────────────────────── -->
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">⚡</div>
+      VALEN
+    </a>
+    <nav class="nav-links">
+      <a href="pages/trending.html" class="nav-link">Trending</a>
+      <a href="pages/on-sale.html"  class="nav-link">On Sale</a>
+      <a href="pages/categories.html" class="nav-link">Categories</a>
+      <a href="pages/platforms.html"  class="nav-link">Platforms</a>
+      <a href="pages/about.html"      class="nav-link">About</a>
+    </nav>
+    <div class="nav-right">
+      <button class="nav-search-btn open-search">🔍 Search</button>
+      <div class="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-nav">
+    <a href="pages/trending.html"   class="nav-link">Trending</a>
+    <a href="pages/on-sale.html"    class="nav-link">On Sale</a>
+    <a href="pages/categories.html" class="nav-link">Categories</a>
+    <a href="pages/platforms.html"  class="nav-link">Platforms</a>
+    <a href="pages/about.html"      class="nav-link">About</a>
+    <button class="nav-link open-search" style="text-align:left">🔍 Search</button>
+  </div>
+</header>
+
+<!-- ── Search overlay ──────────────────────────────────────── -->
+<div id="search-overlay" class="search-overlay">
+  <div class="search-modal">
+    <div class="search-modal-bar">
+      <span style="color:var(--dim);font-size:18px">🔍</span>
+      <input id="search-input" type="text" placeholder="Search products, brands, categories…" autocomplete="off">
+      <button id="search-close" class="search-close">✕</button>
+    </div>
+    <div id="search-results" class="search-results">
+      <p class="search-hint">Start typing to search…</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── Hero ────────────────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-badge">⚡ Honest reviews. Real recommendations.</div>
+  <h1 class="hero-title">VALEN</h1>
+  <p class="hero-sub">Find every product I've recommended across my social media.</p>
+
+  <div class="hero-search">
+    <span style="color:var(--dim);font-size:18px">🔍</span>
+    <input id="hero-search-input" type="text" placeholder="Search products, categories, brands…" autocomplete="off">
+    <button class="btn-search" id="hero-search-btn">Search →</button>
+  </div>
+
+  <div class="hero-pills">
+    <span class="hero-pill-label">Try:</span>
+    <span class="hero-pill" data-q="Sony headphones">Sony headphones</span>
+    <span class="hero-pill" data-q="Air fryer">Air fryer</span>
+    <span class="hero-pill" data-q="Gaming mouse">Gaming mouse</span>
+    <span class="hero-pill" data-q="Kindle">Kindle</span>
+  </div>
+
+  <div class="hero-stats">
+    <div><div class="stat-val" id="stat-products">12</div><div class="stat-label">Recommendations</div></div>
+    <div><div class="stat-val">5</div><div class="stat-label">Platforms</div></div>
+    <div><div class="stat-val">8</div><div class="stat-label">Categories</div></div>
+  </div>
+</section>
+
+<!-- ── Main content ─────────────────────────────────────────── -->
+<main class="container">
+
+  <!-- Trending -->
+  <section class="section">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Hot right now</div>
+        <h2 class="section-title">🔥 Trending</h2>
+      </div>
+      <a href="pages/trending.html" class="section-more">View all →</a>
+    </div>
+    <div class="grid-3" id="trending-grid"></div>
+  </section>
+  <div class="divider"></div>
+
+  <!-- On Sale -->
+  <section class="section">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Limited time</div>
+        <h2 class="section-title">💸 On Sale</h2>
+      </div>
+      <a href="pages/on-sale.html" class="section-more">View all →</a>
+    </div>
+    <div class="grid-3" id="sale-grid"></div>
+  </section>
+  <div class="divider"></div>
+
+  <!-- Categories -->
+  <section class="section">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Explore</div>
+        <h2 class="section-title">Browse by Category</h2>
+      </div>
+      <a href="pages/categories.html" class="section-more">All categories →</a>
+    </div>
+    <div class="grid-4" id="categories-grid"></div>
+  </section>
+  <div class="divider"></div>
+
+  <!-- Platforms -->
+  <section class="section">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Where I create</div>
+        <h2 class="section-title">📲 Browse by Platform</h2>
+      </div>
+      <a href="pages/platforms.html" class="section-more">All platforms →</a>
+    </div>
+    <p style="font-size:14px;color:var(--muted);margin-bottom:20px;margin-top:-12px">
+      Came here from one of my videos? Jump straight to everything featured on that channel.
+    </p>
+    <div class="grid-5" id="platforms-grid"></div>
+  </section>
+  <div class="divider"></div>
+
+  <!-- Latest -->
+  <section class="section">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Just added</div>
+        <h2 class="section-title">Latest Recommendations</h2>
+      </div>
+    </div>
+    <div class="grid-3" id="latest-grid"></div>
+  </section>
+
+</main>
+
+<!-- ── Footer ──────────────────────────────────────────────── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo" style="margin-bottom:0">
+          <div class="nav-logo-icon">⚡</div>
+          VALEN
+        </div>
+        <p>Find every product I've recommended across my social media. Honest reviews. Real scores. No fluff.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social">TikTok</a>
+          <a href="#" class="footer-social">Instagram</a>
+          <a href="#" class="footer-social">YouTube</a>
+          <a href="#" class="footer-social">Pinterest</a>
+          <a href="#" class="footer-social">Facebook</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Discover</h4>
+        <a href="pages/trending.html">Trending</a>
+        <a href="pages/on-sale.html">On Sale</a>
+        <a href="pages/categories.html">Categories</a>
+        <a href="pages/platforms.html">Platforms</a>
+      </div>
+      <div class="footer-col">
+        <h4>Info</h4>
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+        <a href="pages/privacy.html">Privacy Policy</a>
+        <a href="pages/disclosure.html">Affiliate Disclosure</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 VALEN. All rights reserved.</p>
+      <p class="footer-affiliate">VALEN is a participant in the Amazon Associates Programme. As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/core.js"></script>
+<script>
+(async () => {
+  const products = await loadProducts();
+  document.getElementById('stat-products').textContent = products.length;
+
+  // Trending
+  renderGrid(document.getElementById('trending-grid'), products.filter(p => p.trending).slice(0, 3));
+
+  // On Sale
+  renderGrid(document.getElementById('sale-grid'), products.filter(p => p.onSale).slice(0, 3));
+
+  // Latest
+  renderGrid(document.getElementById('latest-grid'), products.slice(0, 6));
+
+  // Categories
+  const catGrid = document.getElementById('categories-grid');
+  catGrid.innerHTML = Object.entries(CATEGORY_META).map(([id, cat]) => {
+    const count = products.filter(p => p.category === id).length;
+    return `<a class="cat-card" href="pages/categories.html?cat=${id}">
+      <div class="cat-emoji">${cat.emoji}</div>
+      <div class="cat-name">${cat.label}</div>
+      <div class="cat-desc">${cat.desc}</div>
+      <div class="cat-count">${count} products</div>
+    </a>`;
+  }).join('');
+
+  // Platforms
+  const platGrid = document.getElementById('platforms-grid');
+  const platIds = ['tiktok', 'instagram', 'youtube', 'pinterest', 'facebook'];
+  platGrid.innerHTML = platIds.map(id => {
+    const m = PLATFORM_META[id];
+    const count = products.filter(p => (p.platforms || []).includes(id)).length;
+    return `<a class="plat-card" href="pages/platforms.html?plat=${id}" style="background:linear-gradient(135deg,${m.color}18,transparent)">
+      <div class="plat-card-top">
+        <div class="plat-icon" style="background:${m.color}22">${m.emoji}</div>
+        ${count ? `<span class="plat-count">${count}</span>` : ''}
+      </div>
+      <div class="plat-name">${m.label}</div>
+      <div class="plat-handle">@valen</div>
+      <div class="plat-cta"><span>🛍 Shop this platform</span><span class="plat-arrow">→</span></div>
+    </a>`;
+  }).join('');
+
+  initMobileNav();
+  initSearch(products);
+
+  // Hero search
+  const heroInput = document.getElementById('hero-search-input');
+  const heroBtn   = document.getElementById('hero-search-btn');
+  function doHeroSearch() {
+    const q = heroInput.value.trim();
+    if (q) location.href = `pages/search.html?q=${encodeURIComponent(q)}`;
+  }
+  heroBtn.addEventListener('click', doHeroSearch);
+  heroInput.addEventListener('keydown', e => { if (e.key === 'Enter') doHeroSearch(); });
+
+  // Quick pills
+  document.querySelectorAll('.hero-pill').forEach(pill => {
+    pill.addEventListener('click', () => {
+      location.href = `pages/search.html?q=${encodeURIComponent(pill.dataset.q)}`;
+    });
+  });
+})();
+</script>
+</body>
+</html>
